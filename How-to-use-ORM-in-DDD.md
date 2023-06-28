@@ -5,7 +5,7 @@
   - Save aggregate: replay events in SQL
     - Event store: append events to event stream (insert into Event select from json...)
     - State store:
-      - Without object serialization: Create insert/update/delete SQL statements with Data Commander
+      - Without object serialization: Create delete/insert/update SQL statements with Data Commander
       - With object serialization: delete/insert/update from/into table from json...)
   - Get aggregate by id:
     - create SQL statement manually
