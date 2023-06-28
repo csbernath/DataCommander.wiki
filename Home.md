@@ -60,28 +60,6 @@ exec workspaces null,'<username>'
 
 This program is freeware and released under the [GNU General Public License](https://www.gnu.org/licenses/gpl-3.0.txt).
 
-## Development environment
-
-.NET 7 version:
-- C# 11
-- [JetBrains Rider](https://www.jetbrains.com/rider/)
-
-.NET 6 version:
-- C# 10
-- [JetBrains Rider](https://www.jetbrains.com/rider/)
- 
-.NET 5 version:
-- C# 9.0
-- Microsoft Visual Studio Community 2019 Version 16.11.6 (editing Forms)
-
-.NET Framework 4.8 version:
-- C# 7.2
-- Microsoft Visual Studio Community 2019 Version 16.9.3
-- Resharper 2021.1.1
-- Microsoft .NET Framework 4.8 (Windows Forms UI)
-- .NET Standard 2.0 (Foundation class libraries)
-- .NET Core 2.2 (unit tests)
-
 ## Screenshots
 <img src="MainMenu.png" alt="Main menu">
 <img src="ObjectExplorer.png" alt="Object Explorer">
