@@ -19,19 +19,6 @@ Features:
 - The output of a query can be displayed as data grid, text, html.
 - The data grid can be exported into Excel file.
 
-## Available providers
-
-### PostgreSQL
-
-Object Explorer
-
-	Schemas
-		Sequences
-		Tables
-			Columns
-		Views
-
-
 ## License
 
 This program is freeware and released under the [GNU General Public License](https://www.gnu.org/licenses/gpl-3.0.txt).
