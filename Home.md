@@ -9,7 +9,7 @@ in [JetBrains Rider](https://www.jetbrains.com/rider/)
 or [Visual Studio](https://visualstudio.microsoft.com/vs/).
 Build the solution.
 
-[Comparing to SQL Server Managament Studio](ComparingToManagementStudio.md)
+[Comparing to SQL Server Managament Studio](Comparing-special-features-of-Data-Commander-to-SQL-Server-Managament-Studio#comparing-special-features-of-data-commander-to-sql-server-managament-studio)
 
 ## [Object-relational mapping (ORM)](https://en.wikipedia.org/wiki/Object-relational_mapping)
 
