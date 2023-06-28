@@ -23,11 +23,6 @@ Features:
 
 This program is freeware and released under the [GNU General Public License](https://www.gnu.org/licenses/gpl-3.0.txt).
 
-## Screenshots
-<img src="MainMenu.png" alt="Main menu">
-<img src="ObjectExplorer.png" alt="Object Explorer">
-<img src="DataGridView.png" alt="Data Grid View">
-
 ## Credits
 
 ![JetBrains Resharper](https://github.com/csbernath/DataCommander/blob/master/resharper-logo.ico)JetBrains Resharper
