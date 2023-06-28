@@ -11,7 +11,7 @@ Build the solution.
 
 [Comparing to SQL Server Managament Studio](Comparing-special-features-of-Data-Commander-to-SQL-Server-Managament-Studio#comparing-special-features-of-data-commander-to-sql-server-managament-studio)
 
-[Object-relational mapping (ORM)](Object-relational mapping (ORM))
+[Object-relational mapping (ORM)](Object-relational-mapping-(ORM))
 
 ## How to use ORM in DDD
 ### Write model
