@@ -11,7 +11,7 @@ exec get 'serverPath','localPath'
 exec get '$/','C:\\Download'
 
 exec history 'path','user'
-exec history '$/EzYSK'
+exec history '$/DataCommander'
 exec history '$/','<username>'
 
 exec status 'path','recursion','workspace','user'
