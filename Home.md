@@ -3,12 +3,6 @@
 Data Commander is a front-end for SQL and other databases.
 The program has a plugin architecture for adding arbitrary data providers.
 
-## How to build executable from source code
-Open git_repository\DataCommander\DataCommander\.Net-7.0\DataCommander.Net-7.0.sln
-in [JetBrains Rider](https://www.jetbrains.com/rider/)
-or [Visual Studio](https://visualstudio.microsoft.com/vs/).
-Build the solution.
-
 [Comparing to SQL Server Managament Studio](Comparing-special-features-of-Data-Commander-to-SQL-Server-Managament-Studio#comparing-special-features-of-data-commander-to-sql-server-managament-studio)
 
 [Object-relational mapping (ORM)](Object-relational-mapping-(ORM))
