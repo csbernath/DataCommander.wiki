@@ -1,10 +1,12 @@
 ## Development environments
 
 .NET 8 version:
+- git_repository\DataCommander\DataCommander.Net-8.0\DataCommander.Net-8.0.sln
 - C# 12
 - [JetBrains Rider](https://www.jetbrains.com/rider/)
 
 .NET 7 version:
+- git_repository\DataCommander\DataCommander.Net-7.0\DataCommander.Net-7.0.sln
 - C# 11
 - [JetBrains Rider](https://www.jetbrains.com/rider/)
 
