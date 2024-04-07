@@ -1,5 +1,9 @@
 ## Development environments
 
+.NET 8 version:
+- C# 12
+- [JetBrains Rider](https://www.jetbrains.com/rider/)
+
 .NET 7 version:
 - C# 11
 - [JetBrains Rider](https://www.jetbrains.com/rider/)
