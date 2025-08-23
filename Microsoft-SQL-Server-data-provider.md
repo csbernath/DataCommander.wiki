@@ -12,8 +12,10 @@ Server
 		        System Tables
                 <Table>
                     Columns
+                    Constraints
                     Triggers
                     Indexes
+                    Statistics
             Views
 			    System Views
                 <View>
