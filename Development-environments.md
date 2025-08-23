@@ -1,5 +1,12 @@
 ## Development environments
 
+.NET 10 version:
+- git branch: Net-10.0
+- solution: git_repository\DataCommander\DataCommander\DataCommander.sln
+- C# 14
+- [JetBrains Rider](https://www.jetbrains.com/rider/)
+- [Microsoft Visual Studio Community](https://visualstudio.microsoft.com/vs/community/) 2022 Version 17.14.13 (August 2025)
+
 .NET 9 version:
 - git branch: master
 - solution: git_repository\DataCommander\DataCommander\DataCommander.sln
