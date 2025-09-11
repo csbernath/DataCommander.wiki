@@ -6,7 +6,7 @@
 ||Light|Dark|
 |---|---|----|
 |MainForm|
-<img width="1040" height="755" alt="image" src="https://github.com/user-attachments/assets/64284ddd-334e-469a-9f3f-689aed99134c" />
+<img width="899" height="585" alt="image" src="https://github.com/user-attachments/assets/ce17846a-8412-48ba-a434-c58dc3be99e1" />
 |c|
 
 ## FoundationMessageBox screenshots
