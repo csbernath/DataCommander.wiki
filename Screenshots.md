@@ -3,6 +3,12 @@
 <img src="ObjectExplorer.png" alt="Object Explorer">
 <img src="DataGridView.png" alt="Data Grid View">
 
+||Light|Dark|
+|---|---|----|
+|MainForm|
+<img width="1040" height="755" alt="image" src="https://github.com/user-attachments/assets/64284ddd-334e-469a-9f3f-689aed99134c" />
+|c|
+
 ## FoundationMessageBox screenshots
 <img width="315" height="152" alt="Clipboard_09-10-2025_01" src="https://github.com/user-attachments/assets/b1bf5126-cb26-4975-99fd-31a1943271c9" />
 <br/>
