@@ -2,6 +2,7 @@
 
 Object Explorer
 
+`
 Databases
     Schemas
         Procedures
@@ -10,3 +11,4 @@ Databases
             Columns
         Types
         Views
+`
