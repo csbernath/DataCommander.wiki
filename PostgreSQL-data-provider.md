@@ -2,8 +2,11 @@
 
 Object Explorer
 
-	Schemas
-		Sequences
-		Tables
-			Columns
-		Views
+Databases
+    Schemas
+        Procedures
+        Sequences
+        Tables
+            Columns
+        Types
+        Views
