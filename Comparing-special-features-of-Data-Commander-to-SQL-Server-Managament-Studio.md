@@ -1,10 +1,10 @@
 ## Comparing special features of Data Commander to SQL Server Managament Studio
-Feature|Data Commander|SQL Server Management Studio v18.1
+Feature|Data Commander|SQL Server Management Studio 22.2.1
 ---|---|---
 Audit: log commands to file|Yes|No
 Auto completion: Pascal case filtering|Yes|No
 Auto completion: column value filter|Yes|No
-Color themes|Light, dark|Light
+Color themes|Light, dark|Light, dark, etc.
 Create insert statements from select|Yes|No
 Drag & drop: file to binary constant|Yes|No
 Edit rows: generate change script|Yes|No
