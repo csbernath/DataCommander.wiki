@@ -1,0 +1,6 @@
+ObjectExplorer
+
+```
+Databases
+    Collections
+```
