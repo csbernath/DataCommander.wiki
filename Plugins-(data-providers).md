@@ -24,6 +24,7 @@ Special databases:
 
 | Provider.Name | Description                                                                                                                         |
 |---------------|-------------------------------------------------------------------------------------------------------------------------------------|
+| MongoDB       | [MongoDB .NET/C# Driver](https://www.mongodb.com/docs/drivers/csharp/current/)                                                      |
 | Msi           | [Windows Installer](https://msdn.microsoft.com/en-us/library/cc185688(v=vs.85).aspx) using [Wix](http://wixtoolset.org)             |
 | MySql         | [MySQL](https://www.mysql.com/)                                                                                                     |
 | Odp           | Oracle using [ODP.NET provider](http://www.oracle.com/technetwork/topics/dotnet/index-085163.html) from Oracle                      |
